@@ -17,8 +17,7 @@ An AI-powered coding interview practice platform.
 - AI hints and resume analysis using the Gemini API
 
 **Stack:** Java · Spring Boot · Spring Security · JWT · Spring Data JPA · Hibernate · PostgreSQL · HTML · CSS · JavaScript
-
-[**Live Demo**](YOUR_LIVE_DEMO_LINK) · [**Source Code**](https://github.com/Monika-200677S/CodePilot-AI)
+[**Source Code**](https://github.com/Monika-200677S/CodePilot-AI)
 
 ---
 
