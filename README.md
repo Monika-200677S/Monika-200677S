@@ -1,109 +1,59 @@
-\<!-- PROFILE HEADER -->
+# Hi, I'm Monika Sainee 👋
 
-\<h1 align="center">Hi 👋, I'm Monika Sainee\</h1> \<h3 align="center">Aspiring Java Backend Developer | Spring Boot | REST APIs\</h3>
+**Java Backend Developer | Spring Boot · PostgreSQL · REST APIs**
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;Building+Real+World+Projects;Always+Learning+and+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;Building+Real+World+Projects;Always+Learning+and+Growing)" alt="Typing SVG" /> \</p>
-
-\<p align="center">   \<a href="[https://github.com/Monika-200677S](https://github.com/Monika-200677S)">     \<img src="[https://komarev.com/ghpvc/?username=Monika-200677S&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=Monika-200677S\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile views"/>   \</a> \</p>
+B.E. student in Artificial Intelligence and Data Science at Rajiv Gandhi Institute of Technology, Mumbai (2027). I build secure, full-stack applications with Java and Spring Boot, and I'm looking for a **Software Development Engineer internship**.
 
 ---
 
-## 👩‍💻 About Me
+## 🚀 Featured Project
 
-- 🎓 B.E. Artificial Intelligence and Data Science student (2027)
-- 💻 Interested in Java Backend Development
-- 🚀 Building applications using Java and Spring Boot
-- 🔐 Learning backend security, REST APIs and database management
-- 🧩 Solved 119+ problems on LeetCode
-- 🌱 Continuously improving my software development skills
+### [CodePilot AI](https://github.com/Monika-200677S/CodePilot-AI)
+An AI-powered coding interview practice platform.
 
----
+- JWT authentication and authorization with Spring Security
+- REST APIs for users, coding questions, bookmarks and progress tracking
+- Responsive dashboard with coding-streak tracking
+- AI hints and resume analysis using the Gemini API
 
-## 💻 Tech Stack
+**Stack:** Java · Spring Boot · Spring Security · JWT · Spring Data JPA · Hibernate · PostgreSQL · HTML · CSS · JavaScript
 
-### Programming Languages
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,cpp,c,js](https://skillicons.dev/icons?i=java,python,cpp,c,js)" />
-\</p>
-
-### Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,hibernate,maven](https://skillicons.dev/icons?i=spring,hibernate,maven)" />
-\</p>
-
-### Database
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
-\</p>
-
-### Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,idea,vscode,docker](https://skillicons.dev/icons?i=git,github,postman,idea,vscode,docker)" />
-\</p>
+[**Live Demo**](YOUR_LIVE_DEMO_LINK) · [**Source Code**](https://github.com/Monika-200677S/CodePilot-AI)
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ Tech Stack
 
-### 1. CodePilot AI
-
-**AI-Powered Coding Interview Preparation Platform**
-
-- Developed REST APIs using Java and Spring Boot.
-- Implemented JWT-based authentication with Spring Security.
-- Integrated PostgreSQL using Spring Data JPA and Hibernate.
-- Integrated Gemini API for AI-powered interview assistance.
-
-🔗 [Live Demo](https://codepilot-ai-43l3.onrender.com)
-
-### 2. Loan Portfolio Analytics System
-
-**SQL-Based Financial Data Analytics**
-
-- Worked with 15,000+ loan records.
-- Designed a normalized MySQL database.
-- Used SQL joins, aggregations and window functions.
-- Analyzed loan defaults, collection efficiency and regional risk.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 Problem Solving
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Monika-200677S&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Monika-200677S\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Monika-200677S&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Monika-200677S\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
-\</p>
+- **119+** problems solved on LeetCode using Java and C++
+- 52 Easy · 58 Medium · 9 Hard
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Monika-200677S&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Monika-200677S\&theme=tokyonight\&hide_border=true)" alt="GitHub streak"/>
-\</p>
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/monikasaini948/)
 
 ---
 
-## 🏆 Achievements
+## 🎯 Currently
 
-- Solved 119+ LeetCode problems.
-- Participated in Smart India Hackathon.
-- Digital Creative Head at E-Cell RGIT.
-- Marketing Member at CRID RGIT.
+- Building more backend projects with Spring Boot
+- Practicing data structures and algorithms every week
+- Looking for an SDE internship in Java backend development
 
 ---
 
-## 🤝 Connect With Me
+## 📫 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Monika-200677S](https://github.com/Monika-200677S)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="ADD_YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile! 😊\</b>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/monika-sainee-abcd38247/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sainimonika38247@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/monikasaini948/)
